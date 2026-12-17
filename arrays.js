@@ -37,3 +37,4 @@ console.log("B ", myArray);
 const mynew2 = myArray.splice(1, 3)
 console.log("C ", myArray);
 console.log(mynew2);
+ method
