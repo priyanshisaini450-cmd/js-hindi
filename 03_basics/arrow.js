@@ -34,14 +34,14 @@ one()
 
 // basic arrow function
 
-const addtwo = (num1, num2) => {
-    return num1 + num2
-}
+// const addTwo = (num1, num2) => {
+//     return num1 + num2
+// }
 
 // Implecit return
 
-const addtwo = (num1, num2) =>  num1 + num2
+// const addTwo = (num1, num2) =>  num1 + num2
 
-const addtwo = (num1, num2) => ({username: "rahul"})
+const addTwo = (num1, num2) => ({username: "rahul"})
 
 console.log(addtwo(2, 8));
